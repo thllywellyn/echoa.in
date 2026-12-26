@@ -321,7 +321,7 @@ export default function App() {
           }
         >
           From monthly planning and creative direction to production and
-          publishing, I stay involved in shaping your content from one month to
+          publishing, we stay involved in shaping your content from one month to
           the next.
         </SectionIntro>
         <Accordion items={services} />

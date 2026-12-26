@@ -43,3 +43,4 @@ Thumbs.db
 *.sw?
 .wrangler/
 *.zip
+push.bat

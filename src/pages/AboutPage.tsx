@@ -140,7 +140,7 @@ export default function AboutPage() {
             <div>
               <p className="eyebrow">Meet the Founders</p>
               <h2>
-                Harshita Pandey & Jayshree Pruthi
+                Harshita Pandey & Jayshree
                 <br/>
                 <em>Co-founders, ECHOA</em>
               </h2>
